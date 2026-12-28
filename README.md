@@ -1,13 +1,24 @@
-# Sample Hardhat Project
+# Ether wallet
 
-This project demonstrates a basic Hardhat use case. It comes with a sample contract, a test for that contract, and a Hardhat Ignition module that deploys that contract.
+A simple smart contract wallet with a web page to use it.
 
-Try running some of the following tasks:
+## What it does
 
-```shell
-npx hardhat help
-npx hardhat test
-REPORT_GAS=true npx hardhat test
-npx hardhat node
-npx hardhat ignition deploy ./ignition/modules/Lock.ts
+- Receives ETH
+- Shows the wallet balance
+- Lets only the owner withdraw
+
+## Built with
+
+Solidity, Hardhat, Next.js, TypeScript and wagmi
+
+## Run it
+
+```bash
+npm install
+npx hardhat compile
 ```
+
+## Note
+
+The web page is in the `frontend` folder. Run `npm install` and `npm run dev` there to start it. I built this while learning. It is not audited, so do not use it with real money.
